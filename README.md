@@ -8,8 +8,6 @@
 
 </div>
 
-## Hey, I'm Kaarf 👋
-
 I build backend systems with **Java and Spring Boot**. I'm interested in what happens when requests overlap, events arrive twice, or a service has to recover. That usually leads me to transaction boundaries, idempotency, and the metrics that tell me whether a design holds up.
 
 ## Selected work
