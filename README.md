@@ -1,49 +1,36 @@
+<!-- GitHub profile README for @K4RF -->
 <div align="center">
 
-# Kaarf · K4RF
+<img src="./assets/profile/banner.png" alt="Kaarf (K4RF) — Backend Developer. Java, Spring Boot, and infrastructure." width="860">
 
-**バックエンド開発 | Backend Development**
-
-Java・Spring Boot を使い、データの整合性と運用を意識した API を開発しています。
-
-[ポートフォリオ](https://reservation-platform-portfolio.web.app/) · [Reservation Platform](https://github.com/K4RF/reservation-platform)
+[![Portfolio](https://img.shields.io/badge/Explore_Portfolio-1D4ED8?style=for-the-badge&logo=googlechrome&logoColor=white)](https://reservation-platform-portfolio.web.app/)
+[![Featured Project](https://img.shields.io/badge/Reservation_Platform-24292F?style=for-the-badge&logo=github&logoColor=white)](https://github.com/K4RF/reservation-platform)
 
 </div>
 
-## Projects
+## Hey, I'm Kaarf 👋
 
-### Reservation Platform · 個人開発
+I build backend systems with **Java and Spring Boot**. I'm interested in what happens when requests overlap, events arrive twice, or a service has to recover. That usually leads me to transaction boundaries, idempotency, and the metrics that tell me whether a design holds up.
 
-同時予約が発生しても、客室在庫と予約データの整合性を保つ宿泊予約システムです。
+## Selected work
 
-- **予約の整合性** — Redisson のロック、JPA の楽観ロック、リクエストの冪等性で重複予約を防止
-- **イベント処理** — Transactional Outbox と Kafka で予約イベントを配信し、コンシューマー側で重複処理を防止
-- **検証と運用** — GitHub Actions で CI を構成。k6 で負荷を検証し、Prometheus と Grafana でメトリクスを可視化
+### Reservation Platform
+
+A personal project about keeping room inventory and reservations consistent under concurrent requests. I used **Redisson locks, JPA optimistic locking, and idempotent requests** for booking, then added a **transactional outbox and Kafka** for events. I validated the system with k6 and used Prometheus and Grafana to observe it.
+
+[Repository](https://github.com/K4RF/reservation-platform) · [Static portfolio demo](https://reservation-platform-portfolio.web.app/) · [v1.0.0 release](https://github.com/K4RF/reservation-platform/releases/tag/v1.0.0)
 
 [![Backend CI](https://github.com/K4RF/reservation-platform/actions/workflows/backend-ci.yml/badge.svg)](https://github.com/K4RF/reservation-platform/actions/workflows/backend-ci.yml)
 [![Portfolio CI](https://github.com/K4RF/reservation-platform/actions/workflows/portfolio-ci.yml/badge.svg)](https://github.com/K4RF/reservation-platform/actions/workflows/portfolio-ci.yml)
-[![Release v1.0.0](https://img.shields.io/badge/release-v1.0.0-2563EB?style=flat-square)](https://github.com/K4RF/reservation-platform/releases/tag/v1.0.0)
 
-[設計・実装](https://github.com/K4RF/reservation-platform#readme) · [公開ポートフォリオ（静的デモ）](https://reservation-platform-portfolio.web.app/)
+### Korean Dialect Translator
 
-### 方言翻訳サービス · 卒業制作（チーム開発）
+A team capstone at Gachon University. I implemented account and admin APIs, a dialect quiz, and the backend workflow that sends reviewed translation feedback to a FastAPI retraining endpoint. I also handled most of the department server work, including the initial setup, CI configuration, and **GitHub Actions → SSH → Gradle → Podman** deployment workflow.
 
-- **バックエンド** — 会員認証、管理者機能、方言クイズ API を担当。翻訳へのフィードバックを FastAPI の再学習 API に連携
-- **サーバー** — 大学の学科サーバーの初期設定、CI、デプロイ環境の整備を担当。GitHub Actions から SSH 経由で Gradle ビルドと Podman コンテナの再起動を自動化
+## Tools I work with
 
-## Tech Stack
+![Java, Spring, MySQL, Redis, Kafka, Docker, GitHub Actions, Prometheus, and Grafana](https://skillicons.dev/icons?i=java,spring,mysql,redis,kafka,docker,githubactions,prometheus,grafana&perline=9&theme=dark)
 
-![Java](https://img.shields.io/badge/Java-215387?style=flat-square)
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-39742E?style=flat-square&logo=springboot&logoColor=white)
-![Spring Security](https://img.shields.io/badge/Spring_Security-39742E?style=flat-square&logo=springsecurity&logoColor=white)
-![JPA](https://img.shields.io/badge/JPA-59666C?style=flat-square)
-![MySQL](https://img.shields.io/badge/MySQL-315C91?style=flat-square&logo=mysql&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-A52625?style=flat-square&logo=redis&logoColor=white)
-![Apache Kafka](https://img.shields.io/badge/Apache_Kafka-231F20?style=flat-square&logo=apachekafka&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-1767AA?style=flat-square&logo=docker&logoColor=white)
-![Podman](https://img.shields.io/badge/Podman-6C3FB3?style=flat-square&logo=podman&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-185EA9?style=flat-square&logo=githubactions&logoColor=white)
-
-## In English
-
-I build backend APIs with Java and Spring Boot. My main project, Reservation Platform, demonstrates concurrency control, event-driven processing, and observability. For my capstone project, I implemented backend features and set up the university department server and its deployment workflow.
+**Backend** · Java, Spring Boot, Spring Security, JPA  
+**Data & messaging** · MySQL, Redis, Kafka  
+**Infrastructure & verification** · Docker, Podman, GitHub Actions, Prometheus, Grafana, k6
