@@ -42,4 +42,4 @@ A team capstone at Gachon University. I implemented account and admin APIs, a di
 
 </div>
 
-<sub>Snapshot: Dec 29, 2025 – Dec 29, 2026. Activity uses GitHub contribution records for public repositories. Commit timing uses unique commits authored by K4RF on the default branches of K4RF's public repositories. Morning 06:00–11:59 · Daytime 12:00–17:59 · Evening 18:00–23:59 · Night 00:00–05:59 (UTC+09:00).</sub>
+<sub>Dec 29, 2025 – Dec 29, 2026 · Commit times in UTC+09:00.</sub>
