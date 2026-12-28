@@ -32,12 +32,3 @@ For my team capstone at Gachon University, I built account and admin APIs, a dia
 ## Tech stack
 
 ![Java, Spring, MySQL, Redis, Kafka, Docker, GitHub Actions, Prometheus, and Grafana](https://skillicons.dev/icons?i=java,spring,mysql,redis,kafka,docker,githubactions,prometheus,grafana&perline=9&theme=dark)
-
-## GitHub activity
-
-<div align="center">
-
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=K4RF&amp;theme=github_dark" alt="K4RF GitHub statistics" width="405">
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=K4RF&amp;theme=github_dark&amp;utcOffset=9" alt="K4RF hourly commit activity in UTC+09:00" width="405">
-
-</div>
