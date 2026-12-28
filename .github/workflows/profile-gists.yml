@@ -1,0 +1,37 @@
+name: Refresh profile Gists
+
+on:
+  schedule:
+    - cron: '23 18 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: profile-gists
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    if: github.repository == 'K4RF/K4RF' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - name: Refresh public profile metrics
+        shell: pwsh
+        env:
+          GH_TOKEN: ${{ secrets.PROFILE_GIST_TOKEN }}
+          STATS_GIST_ID: 27d3eafee4676cf758f8350b5f847be4
+          RHYTHM_GIST_ID: f878533290b484fc8f3f768f33c200b5
+        run: |
+          if ([string]::IsNullOrWhiteSpace($env:GH_TOKEN)) {
+            throw 'Set the PROFILE_GIST_TOKEN repository secret with Gists read/write permission.'
+          }
+          $snapshot = Join-Path $env:RUNNER_TEMP 'profile-gist-metrics.json'
+          ./.github/scripts/collect-profile-metrics.ps1 -SnapshotPath $snapshot | Out-Null
+          ./.github/scripts/update-profile-gists.ps1 -Snapshot $snapshot -StatsId $env:STATS_GIST_ID -RhythmId $env:RHYTHM_GIST_ID
