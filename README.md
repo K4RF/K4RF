@@ -1,7 +1,7 @@
 <!-- GitHub profile README for @K4RF -->
 <div align="center">
 
-<img src="./assets/profile/banner.png" alt="Kaarf (K4RF) — Backend Developer. Java, Spring Boot, and infrastructure." width="860">
+<img src="https://capsule-render.vercel.app/api?type=soft&amp;color=0:0E1B30,100:245D74&amp;height=240&amp;section=header&amp;text=Kaarf&amp;fontSize=72&amp;fontColor=F5F9FF&amp;fontAlignY=38&amp;desc=Backend%20Developer%20%C2%B7%20K4RF&amp;descAlignY=68&amp;descSize=23" alt="Kaarf (K4RF) — Backend Developer" width="860">
 
 [![Portfolio](https://img.shields.io/badge/Explore_Portfolio-1D4ED8?style=for-the-badge&logo=googlechrome&logoColor=white)](https://reservation-platform-portfolio.web.app/)
 [![Featured Project](https://img.shields.io/badge/Reservation_Platform-24292F?style=for-the-badge&logo=github&logoColor=white)](https://github.com/K4RF/reservation-platform)
@@ -37,9 +37,7 @@ A team capstone at Gachon University. I implemented account and admin APIs, a di
 
 <div align="center">
 
-<img src="./assets/profile/github-activity.png" width="405" alt="Public GitHub activity: 1,033 commits (69.8%), 227 pull requests (15.3%), 220 issues (14.9%), and 0 code reviews across 5 repositories.">
-<img src="./assets/profile/commit-timing.png" width="405" alt="Commit timing in UTC+09:00: morning 58 (5.5%), daytime 170 (16.0%), evening 507 (47.8%), and night 325 (30.7%).">
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=K4RF&amp;theme=github_dark" alt="K4RF GitHub statistics" width="405">
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=K4RF&amp;theme=github_dark&amp;utcOffset=9" alt="K4RF hourly commit activity in UTC+09:00" width="405">
 
 </div>
-
-<sub>Dec 29, 2025 – Dec 29, 2026 · Commit times in UTC+09:00.</sub>
