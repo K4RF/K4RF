@@ -32,3 +32,14 @@ A team capstone at Gachon University. I implemented account and admin APIs, a di
 **Backend** · Java, Spring Boot, Spring Security, JPA  
 **Data & messaging** · MySQL, Redis, Kafka  
 **Infrastructure & verification** · Docker, Podman, GitHub Actions, Prometheus, Grafana, k6
+
+## GitHub activity
+
+<div align="center">
+
+<img src="./assets/profile/github-activity.png" width="405" alt="Public GitHub activity: 1,033 commits (69.8%), 227 pull requests (15.3%), 220 issues (14.9%), and 0 code reviews across 5 repositories.">
+<img src="./assets/profile/commit-timing.png" width="405" alt="Commit timing in UTC+09:00: morning 58 (5.5%), daytime 170 (16.0%), evening 507 (47.8%), and night 325 (30.7%).">
+
+</div>
+
+<sub>Snapshot: Dec 29, 2025 – Dec 29, 2026. Activity uses GitHub contribution records for public repositories. Commit timing uses unique commits authored by K4RF on the default branches of K4RF's public repositories. Morning 06:00–11:59 · Daytime 12:00–17:59 · Evening 18:00–23:59 · Night 00:00–05:59 (UTC+09:00).</sub>
