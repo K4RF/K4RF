@@ -8,8 +8,6 @@
 
 </div>
 
-## Hey, I'm Kaarf 👋
-
 I build backend systems with **Java and Spring Boot**. I'm interested in what happens when requests overlap, events arrive twice, or a service has to recover. That usually leads me to transaction boundaries, idempotency, and the metrics that tell me whether a design holds up.
 
 ## Selected work
@@ -34,3 +32,14 @@ A team capstone at Gachon University. I implemented account and admin APIs, a di
 **Backend** · Java, Spring Boot, Spring Security, JPA  
 **Data & messaging** · MySQL, Redis, Kafka  
 **Infrastructure & verification** · Docker, Podman, GitHub Actions, Prometheus, Grafana, k6
+
+## GitHub activity
+
+<div align="center">
+
+<img src="./assets/profile/github-activity.png" width="405" alt="Public GitHub activity: 1,033 commits (69.8%), 227 pull requests (15.3%), 220 issues (14.9%), and 0 code reviews across 5 repositories.">
+<img src="./assets/profile/commit-timing.png" width="405" alt="Commit timing in UTC+09:00: morning 58 (5.5%), daytime 170 (16.0%), evening 507 (47.8%), and night 325 (30.7%).">
+
+</div>
+
+<sub>Dec 29, 2025 – Dec 29, 2026 · Commit times in UTC+09:00.</sub>
